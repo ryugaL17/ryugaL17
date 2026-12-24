@@ -110,9 +110,9 @@ b += f'<text x="54" y="136" class="m b" font-size="14" letter-spacing="1" fill="
 b += f'<text x="52" y="204" class="m b" font-size="66" letter-spacing="-2" fill="{INK}">{OWNER}</text>'
 b += f'<text x="54" y="244" class="s" font-size="19" fill="{INK}">Full-stack engineer building web, mobile &amp; AI products.</text>'
 b += f'<text x="54" y="302" class="m" font-size="15" fill="{MUTED}">DISK: {esc(" · ".join(top_langs))}</text>'
-b += f'<rect x="772" y="112" width="200" height="206" fill="{BG}" stroke="{INK}" stroke-width="2"/>'
-b += avatar_rects(788, 120, 168, 21)
-b += f'<text x="872" y="311" text-anchor="middle" class="m b" font-size="13" fill="{INK}">@{OWNER}</text>'
+b += f'<rect x="748" y="112" width="200" height="206" fill="{BG}" stroke="{INK}" stroke-width="2"/>'
+b += avatar_rects(764, 120, 168, 21)
+b += f'<text x="848" y="311" text-anchor="middle" class="m b" font-size="13" fill="{INK}">@{OWNER}</text>'
 boxes = [("Contributions", f"{total}", True), ("Streak", f"{current}d", True), ("Followers", f"{followers}", True), ("Primary", top_langs[0] if top_langs else "-", False)]
 for i, (lab, val, num) in enumerate(boxes):
     bx = 52 + i * 227
