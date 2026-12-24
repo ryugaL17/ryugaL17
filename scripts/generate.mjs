@@ -1,5 +1,5 @@
 // Generates the README artwork in assets/ from the MIT-licensed templates in scripts/templates
-// (awesome-github-profile by its contributors, see scripts/templates/LICENSE), recolored to black / brown / beige.
+// (awesome-github-profile by its contributors, see scripts/templates/LICENSE), recolored to midnight, mint and violet.
 //   assets/banner.svg    <- dark-elegant
 //   assets/sphere.svg    <- tech-sphere
 //   assets/dashboard.svg <- analytics-grid, filled with live GitHub data
@@ -41,20 +41,14 @@ function mustReplace(svg, re, to) {
   return svg.replace(re, to);
 }
 
-const WARM = { "#fde68a": "#f1e2c4", "#d4af37": "#b98a55", "#a07c1f": "#6e4a2a", "#0c0c0e": "#0b0907", "#f5f5f0": "#efe6d4", "#a3a3a3": "#a39682" };
-const SPHERE = {
-  "#5cffd9": "#e6d5b8", "#a78bfa": "#b87a45", "#cbd5e1": "#d8cbb3", "#fef3c7": "#f6ecd6", "#1a2238": "#2a2018", "#040614": "#0b0907",
-  "#e8edff": "#efe6d4", "#a5b4cf": "#bfb29a", "#5a648b": "#8f8470", "#1a2a52": "#3a2a1c", "#0a1230": "#1a120c", "#0a0f24": "#110d0a",
-};
-const GRID = {
-  "#a78bfa": "#b87a45", "#67e8f9": "#e6d5b8", "#64748b": "#8f8470", "#4ade80": "#d9b77a", "#1f2540": "#2a2018", "#fcd34d": "#c9a56a",
-  "#f1f5f9": "#efe6d4", "#1a2540": "#2a2018", "#fef3c7": "#f6ecd6", "#94a3b8": "#a39682", "#e2e8f0": "#e6dccb", "#475569": "#6b5d4c",
-  "#15192e": "#1a140f", "#0e1224": "#120e0b", "#0a0f1f": "#0d0a08", "#070a16": "#0b0907",
-};
+// Theme: midnight, mint and violet. The sphere and dashboard templates already use it, so only the banner is recolored.
+const BANNER = { "#fde68a": "#c9fff0", "#d4af37": "#5cffd9", "#a07c1f": "#7c5cf0", "#0c0c0e": "#070a16", "#f5f5f0": "#f1f5ff", "#a3a3a3": "#94a3b8" };
+const SPHERE = {};
+const GRID = {};
 
 // ---------- banner (Dark Elegant) ----------
 {
-  let s = recolor(tpl("dark-elegant.svg"), WARM);
+  let s = recolor(tpl("dark-elegant.svg"), BANNER);
   s = setSlot(s, "monogram", "YR");
   s = setSlot(s, "name", "Yuvraj");
   s = setSlot(s, "tagline", "FULL-STACK ENGINEER · WEB · MOBILE · AI");
@@ -139,7 +133,7 @@ const points = (vals, x0, dx, yBase, yTop) => {
   s = setSlot(s, "kpi_commits", fmtN(c30));
   s = setSlot(s, "commits_delta", p30 >= 5 ? `${Math.round(((c30 - p30) / p30) * 100)}%` : "new");
   const spark = points(bin(last(30), 10, 3), 18, 220 / 9, 122, 100);
-  s = mustReplace(s, /(<polyline points=")[^"]*(" fill="none" stroke="#d9b77a")/, `$1${spark}$2`);
+  s = mustReplace(s, /(<polyline points=")[^"]*(" fill="none" stroke="#4ade80")/, `$1${spark}$2`);
   s = mustReplace(s, /(<polyline points=")[^"]*( 238,123 18,123" fill="url\(#ag-spark1\)")/, `$1${spark}$2`);
   // tile 2: streak
   s = setSlot(s, "kpi_streak", String(current));
@@ -161,8 +155,8 @@ const points = (vals, x0, dx, yBase, yTop) => {
   s = s.replace(/<circle cx="(\d+)" cy="106" r="5"[^>]*\/>/g, (_, cx) => {
     const r = wk[i++] / wMax;
     return r > 0
-      ? `<circle cx="${cx}" cy="106" r="5" fill="#e6d5b8" opacity="${(0.35 + 0.65 * r).toFixed(2)}"/>`
-      : `<circle cx="${cx}" cy="106" r="5" fill="#2a2018"/>`;
+      ? `<circle cx="${cx}" cy="106" r="5" fill="#67e8f9" opacity="${(0.35 + 0.65 * r).toFixed(2)}"/>`
+      : `<circle cx="${cx}" cy="106" r="5" fill="#1a2540"/>`;
   });
   // trend: 90 days in 30 three-day buckets
   const vel = points(bin(last(90), 30, 3), 18, (1062 - 18) / 29, 70, 14);
@@ -177,7 +171,7 @@ const points = (vals, x0, dx, yBase, yTop) => {
 
 // ---------- tech stack chips ----------
 {
-  const C = { line: "#efe6d4", brown: "#b87a45", beige: "#e6d5b8", text: "#efe6d4", card: "#0d0a08" };
+  const C = { line: "#f1f5ff", brown: "#5cffd9", beige: "#c4b5fd", text: "#e8edff", card: "#070a16" };
   const iconDir = join(root, "scripts/node_modules/simple-icons/icons");
   const groups = [
     ["LANGUAGES", [["TypeScript", "typescript"], ["JavaScript", "javascript"], ["Python", "python"], ["Dart", "dart"]]],

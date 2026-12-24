@@ -1,28 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Analytics Grid hero">
   <defs>
     <linearGradient id="ag-stage" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#0d0a08"/>
-      <stop offset="1" stop-color="#0b0907"/>
+      <stop offset="0" stop-color="#0a0f1f"/>
+      <stop offset="1" stop-color="#070a16"/>
     </linearGradient>
     <linearGradient id="ag-card" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#1a140f"/>
-      <stop offset="1" stop-color="#120e0b"/>
+      <stop offset="0" stop-color="#15192e"/>
+      <stop offset="1" stop-color="#0e1224"/>
     </linearGradient>
     <linearGradient id="ag-spark1" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#d9b77a" stop-opacity="0.5"/>
-      <stop offset="1" stop-color="#d9b77a" stop-opacity="0"/>
+      <stop offset="0" stop-color="#4ade80" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#4ade80" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="ag-spark2" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#b87a45" stop-opacity="0.5"/>
-      <stop offset="1" stop-color="#b87a45" stop-opacity="0"/>
+      <stop offset="0" stop-color="#a78bfa" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="ag-spark3" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#c9a56a" stop-opacity="0.5"/>
-      <stop offset="1" stop-color="#c9a56a" stop-opacity="0"/>
+      <stop offset="0" stop-color="#fcd34d" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#fcd34d" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="ag-spark4" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#e6d5b8" stop-opacity="0.5"/>
-      <stop offset="1" stop-color="#e6d5b8" stop-opacity="0"/>
+      <stop offset="0" stop-color="#67e8f9" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#67e8f9" stop-opacity="0"/>
     </linearGradient>
   </defs>
 
@@ -30,42 +30,42 @@
 
   <!-- Top label strip -->
   <g font-family="'JetBrains Mono', monospace" font-size="10" letter-spacing="4">
-    <g transform="translate(60,52)" fill="#d9b77a">
+    <g transform="translate(60,52)" fill="#4ade80">
       <circle cx="6" cy="-3" r="3.5">
         <animate attributeName="opacity" values="0.4;1;0.4" dur="1.4s" repeatCount="indefinite"/>
       </circle>
       <text x="20" y="0">UPDATED 2026-12-24</text>
     </g>
-    <g transform="translate(1140,52)" fill="#a39682" text-anchor="end">
+    <g transform="translate(1140,52)" fill="#94a3b8" text-anchor="end">
       <text x="-20" y="0">DASHBOARD · 2026 Q4</text>
-      <line x1="-14" y1="-4" x2="0" y2="-4" stroke="#a39682" stroke-width="0.5"/>
+      <line x1="-14" y1="-4" x2="0" y2="-4" stroke="#94a3b8" stroke-width="0.5"/>
     </g>
   </g>
 
   <!-- Headline -->
-  <text x="60" y="100" font-family="'Inter', 'Space Grotesk', system-ui, sans-serif" font-size="28" font-weight="700" fill="#e6dccb">Today, in numbers.</text>
-  <text x="60" y="124" font-family="'JetBrains Mono', monospace" font-size="11" fill="#8f8470" letter-spacing="2"><tspan data-slot="name" data-max="85" data-case="upper">YUVRAJ</tspan>  ·  CONTRIBUTIONS · STREAK · PULL REQUESTS · CADENCE</text>
+  <text x="60" y="100" font-family="'Inter', 'Space Grotesk', system-ui, sans-serif" font-size="28" font-weight="700" fill="#e2e8f0">Today, in numbers.</text>
+  <text x="60" y="124" font-family="'JetBrains Mono', monospace" font-size="11" fill="#64748b" letter-spacing="2"><tspan data-slot="name" data-max="85" data-case="upper">YUVRAJ</tspan>  ·  CONTRIBUTIONS · STREAK · PULL REQUESTS · CADENCE</text>
 
   <!-- Four KPI cards -->
   <!-- Card 1: COMMITS -->
   <g transform="translate(60,148)">
-    <rect width="262" height="128" rx="12" fill="url(#ag-card)" stroke="#2a2018" stroke-width="0.7"/>
-    <text x="18" y="32" font-family="'JetBrains Mono', monospace" font-size="9" fill="#8f8470" letter-spacing="3">CONTRIBUTIONS · 30D</text>
-    <text x="18" y="74" font-family="'Inter', system-ui, sans-serif" font-size="36" font-weight="700" fill="#efe6d4" data-slot="kpi_commits" data-max="12">59</text>
-    <text x="18" y="92" font-family="'JetBrains Mono', monospace" font-size="11" fill="#d9b77a">▲ <tspan data-slot="commits_delta" data-max="23">new</tspan>  vs prev 30d</text>
+    <rect width="262" height="128" rx="12" fill="url(#ag-card)" stroke="#1f2540" stroke-width="0.7"/>
+    <text x="18" y="32" font-family="'JetBrains Mono', monospace" font-size="9" fill="#64748b" letter-spacing="3">CONTRIBUTIONS · 30D</text>
+    <text x="18" y="74" font-family="'Inter', system-ui, sans-serif" font-size="36" font-weight="700" fill="#f1f5f9" data-slot="kpi_commits" data-max="12">59</text>
+    <text x="18" y="92" font-family="'JetBrains Mono', monospace" font-size="11" fill="#4ade80">▲ <tspan data-slot="commits_delta" data-max="23">new</tspan>  vs prev 30d</text>
     <!-- sparkline -->
-    <polyline points="18.0,122.0 42.4,122.0 66.9,122.0 91.3,122.0 115.8,120.8 140.2,122.0 164.7,122.0 189.1,122.0 213.6,100.0 238.0,121.6" fill="none" stroke="#d9b77a" stroke-width="1.4"/>
+    <polyline points="18.0,122.0 42.4,122.0 66.9,122.0 91.3,122.0 115.8,120.8 140.2,122.0 164.7,122.0 189.1,122.0 213.6,100.0 238.0,121.6" fill="none" stroke="#4ade80" stroke-width="1.4"/>
     <polyline points="18.0,122.0 42.4,122.0 66.9,122.0 91.3,122.0 115.8,120.8 140.2,122.0 164.7,122.0 189.1,122.0 213.6,100.0 238.0,121.6 238,123 18,123" fill="url(#ag-spark1)"/>
   </g>
 
   <!-- Card 2: STREAK -->
   <g transform="translate(338,148)">
-    <rect width="262" height="128" rx="12" fill="url(#ag-card)" stroke="#2a2018" stroke-width="0.7"/>
-    <text x="18" y="32" font-family="'JetBrains Mono', monospace" font-size="9" fill="#8f8470" letter-spacing="3">STREAK · CURRENT</text>
-    <text x="18" y="74" font-family="'Inter', system-ui, sans-serif" font-size="36" font-weight="700" fill="#efe6d4"><tspan data-slot="kpi_streak" data-max="11">1</tspan><tspan font-size="20" fill="#b87a45">d</tspan></text>
-    <text x="18" y="92" font-family="'JetBrains Mono', monospace" font-size="11" fill="#b87a45">→ longest <tspan data-slot="streak_longest" data-max="19">1d</tspan> · <tspan data-slot="streak_longest_year" data-max="4">2026</tspan></text>
+    <rect width="262" height="128" rx="12" fill="url(#ag-card)" stroke="#1f2540" stroke-width="0.7"/>
+    <text x="18" y="32" font-family="'JetBrains Mono', monospace" font-size="9" fill="#64748b" letter-spacing="3">STREAK · CURRENT</text>
+    <text x="18" y="74" font-family="'Inter', system-ui, sans-serif" font-size="36" font-weight="700" fill="#f1f5f9"><tspan data-slot="kpi_streak" data-max="11">1</tspan><tspan font-size="20" fill="#a78bfa">d</tspan></text>
+    <text x="18" y="92" font-family="'JetBrains Mono', monospace" font-size="11" fill="#a78bfa">→ longest <tspan data-slot="streak_longest" data-max="19">1d</tspan> · <tspan data-slot="streak_longest_year" data-max="4">2026</tspan></text>
     <!-- streak bars -->
-    <g fill="#b87a45">
+    <g fill="#a78bfa">
       <rect x="18" y="115" width="6" height="7" opacity="0.4"/>
       <rect x="28" y="114" width="6" height="8" opacity="0.45"/>
       <rect x="38" y="111" width="6" height="11" opacity="0.5"/>
@@ -89,53 +89,53 @@
 
   <!-- Card 3: MERGES -->
   <g transform="translate(616,148)">
-    <rect width="262" height="128" rx="12" fill="url(#ag-card)" stroke="#2a2018" stroke-width="0.7"/>
-    <text x="18" y="32" font-family="'JetBrains Mono', monospace" font-size="9" fill="#8f8470" letter-spacing="3">PULL REQUESTS · YEAR</text>
-    <text x="18" y="74" font-family="'Inter', system-ui, sans-serif" font-size="36" font-weight="700" fill="#efe6d4" data-slot="kpi_merges" data-max="11">1</text>
-    <text x="18" y="92" font-family="'JetBrains Mono', monospace" font-size="11" fill="#c9a56a">→ 55 issues · 0 reviews</text>
+    <rect width="262" height="128" rx="12" fill="url(#ag-card)" stroke="#1f2540" stroke-width="0.7"/>
+    <text x="18" y="32" font-family="'JetBrains Mono', monospace" font-size="9" fill="#64748b" letter-spacing="3">PULL REQUESTS · YEAR</text>
+    <text x="18" y="74" font-family="'Inter', system-ui, sans-serif" font-size="36" font-weight="700" fill="#f1f5f9" data-slot="kpi_merges" data-max="11">1</text>
+    <text x="18" y="92" font-family="'JetBrains Mono', monospace" font-size="11" fill="#fcd34d">→ 55 issues · 0 reviews</text>
   </g>
 
   <!-- Card 4: CADENCE -->
   <g transform="translate(894,148)">
-    <rect width="246" height="128" rx="12" fill="url(#ag-card)" stroke="#2a2018" stroke-width="0.7"/>
-    <text x="18" y="32" font-family="'JetBrains Mono', monospace" font-size="9" fill="#8f8470" letter-spacing="3">CADENCE · 90D</text>
-    <text x="18" y="74" font-family="'Inter', system-ui, sans-serif" font-size="32" font-weight="700" fill="#efe6d4" data-slot="kpi_cadence" data-max="11">mon</text>
-    <text x="18" y="92" font-family="'JetBrains Mono', monospace" font-size="11" fill="#e6d5b8" data-slot="cadence_note" data-max="34">busiest day · 92%</text>
+    <rect width="246" height="128" rx="12" fill="url(#ag-card)" stroke="#1f2540" stroke-width="0.7"/>
+    <text x="18" y="32" font-family="'JetBrains Mono', monospace" font-size="9" fill="#64748b" letter-spacing="3">CADENCE · 90D</text>
+    <text x="18" y="74" font-family="'Inter', system-ui, sans-serif" font-size="32" font-weight="700" fill="#f1f5f9" data-slot="kpi_cadence" data-max="11">mon</text>
+    <text x="18" y="92" font-family="'JetBrains Mono', monospace" font-size="11" fill="#67e8f9" data-slot="cadence_note" data-max="34">busiest day · 92%</text>
     <!-- weekday dots -->
-    <g font-family="'JetBrains Mono', monospace" font-size="9" fill="#8f8470">
-      <circle cx="32" cy="106" r="5" fill="#e6d5b8" opacity="1.00"/><text x="32" y="120" text-anchor="middle">M</text>
-      <circle cx="62" cy="106" r="5" fill="#e6d5b8" opacity="0.39"/><text x="62" y="120" text-anchor="middle">T</text>
-      <circle cx="92" cy="106" r="5" fill="#2a2018"/><text x="92" y="120" text-anchor="middle">W</text>
-      <circle cx="122" cy="106" r="5" fill="#e6d5b8" opacity="0.36"/><text x="122" y="120" text-anchor="middle">T</text>
-      <circle cx="152" cy="106" r="5" fill="#e6d5b8" opacity="0.36"/><text x="152" y="120" text-anchor="middle">F</text>
-      <circle cx="182" cy="106" r="5" fill="#2a2018"/><text x="182" y="120" text-anchor="middle">S</text>
-      <circle cx="212" cy="106" r="5" fill="#2a2018"/><text x="212" y="120" text-anchor="middle">S</text>
+    <g font-family="'JetBrains Mono', monospace" font-size="9" fill="#64748b">
+      <circle cx="32" cy="106" r="5" fill="#67e8f9" opacity="1.00"/><text x="32" y="120" text-anchor="middle">M</text>
+      <circle cx="62" cy="106" r="5" fill="#67e8f9" opacity="0.39"/><text x="62" y="120" text-anchor="middle">T</text>
+      <circle cx="92" cy="106" r="5" fill="#1a2540"/><text x="92" y="120" text-anchor="middle">W</text>
+      <circle cx="122" cy="106" r="5" fill="#67e8f9" opacity="0.36"/><text x="122" y="120" text-anchor="middle">T</text>
+      <circle cx="152" cy="106" r="5" fill="#67e8f9" opacity="0.36"/><text x="152" y="120" text-anchor="middle">F</text>
+      <circle cx="182" cy="106" r="5" fill="#1a2540"/><text x="182" y="120" text-anchor="middle">S</text>
+      <circle cx="212" cy="106" r="5" fill="#1a2540"/><text x="212" y="120" text-anchor="middle">S</text>
     </g>
   </g>
 
   <!-- Trend chart (full width) -->
   <g transform="translate(60,296)">
-    <rect width="1080" height="84" rx="12" fill="url(#ag-card)" stroke="#2a2018" stroke-width="0.7"/>
-    <text x="18" y="22" font-family="'JetBrains Mono', monospace" font-size="9" fill="#8f8470" letter-spacing="3">CONTRIBUTION VELOCITY · 90 DAYS</text>
+    <rect width="1080" height="84" rx="12" fill="url(#ag-card)" stroke="#1f2540" stroke-width="0.7"/>
+    <text x="18" y="22" font-family="'JetBrains Mono', monospace" font-size="9" fill="#64748b" letter-spacing="3">CONTRIBUTION VELOCITY · 90 DAYS</text>
 
     <!-- area -->
     <polyline points="18.0,70.0 54.0,70.0 90.0,70.0 126.0,70.0 162.0,70.0 198.0,70.0 234.0,70.0 270.0,70.0 306.0,70.0 342.0,70.0 378.0,70.0 414.0,70.0 450.0,70.0 486.0,70.0 522.0,70.0 558.0,70.0 594.0,70.0 630.0,70.0 666.0,69.0 702.0,70.0 738.0,70.0 774.0,70.0 810.0,70.0 846.0,70.0 882.0,66.9 918.0,70.0 954.0,70.0 990.0,70.0 1026.0,14.0 1062.0,69.0" fill="url(#ag-spark2)"/>
-    <polyline points="18.0,70.0 54.0,70.0 90.0,70.0 126.0,70.0 162.0,70.0 198.0,70.0 234.0,70.0 270.0,70.0 306.0,70.0 342.0,70.0 378.0,70.0 414.0,70.0 450.0,70.0 486.0,70.0 522.0,70.0 558.0,70.0 594.0,70.0 630.0,70.0 666.0,69.0 702.0,70.0 738.0,70.0 774.0,70.0 810.0,70.0 846.0,70.0 882.0,66.9 918.0,70.0 954.0,70.0 990.0,70.0 1026.0,14.0 1062.0,69.0" fill="none" stroke="#b87a45" stroke-width="1.6"/>
+    <polyline points="18.0,70.0 54.0,70.0 90.0,70.0 126.0,70.0 162.0,70.0 198.0,70.0 234.0,70.0 270.0,70.0 306.0,70.0 342.0,70.0 378.0,70.0 414.0,70.0 450.0,70.0 486.0,70.0 522.0,70.0 558.0,70.0 594.0,70.0 630.0,70.0 666.0,69.0 702.0,70.0 738.0,70.0 774.0,70.0 810.0,70.0 846.0,70.0 882.0,66.9 918.0,70.0 954.0,70.0 990.0,70.0 1026.0,14.0 1062.0,69.0" fill="none" stroke="#a78bfa" stroke-width="1.6"/>
 
     <!-- live dot at end -->
-    <circle cx="1062.0" cy="69.0" r="4" fill="#f6ecd6">
+    <circle cx="1062.0" cy="69.0" r="4" fill="#fef3c7">
       <animate attributeName="r" values="4;7;4" dur="1.6s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="1062.0" cy="69.0" r="10" fill="none" stroke="#f6ecd6" stroke-width="0.6">
+    <circle cx="1062.0" cy="69.0" r="10" fill="none" stroke="#fef3c7" stroke-width="0.6">
       <animate attributeName="r" values="10;18;10" dur="1.6s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0.6;0;0.6" dur="1.6s" repeatCount="indefinite"/>
     </circle>
 
-    <text x="1062" y="74" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="9" fill="#b87a45">peak day · <tspan data-slot="velocity_peak" data-max="6">55</tspan></text>
+    <text x="1062" y="74" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="9" fill="#a78bfa">peak day · <tspan data-slot="velocity_peak" data-max="6">55</tspan></text>
   </g>
 
   <!-- Footer signature -->
-  <g transform="translate(60,400)" font-family="'JetBrains Mono', monospace" font-size="10" letter-spacing="3" fill="#6b5d4c">
+  <g transform="translate(60,400)" font-family="'JetBrains Mono', monospace" font-size="10" letter-spacing="3" fill="#475569">
     <text>GITHUB.COM/RYUGAL17  ·  PAST 12 MONTHS: 60 CONTRIBUTIONS</text>
   </g>
 </svg>

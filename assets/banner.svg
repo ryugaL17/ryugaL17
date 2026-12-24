@@ -1,24 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Dark Elegant hero">
   <defs>
     <radialGradient id="de-vignette" cx="0.5" cy="0.5" r="0.7">
-      <stop offset="0"   stop-color="#0b0907" stop-opacity="0"/>
+      <stop offset="0"   stop-color="#070a16" stop-opacity="0"/>
       <stop offset="1"   stop-color="#000000" stop-opacity="0.7"/>
     </radialGradient>
 
     <!-- Gold tone -->
     <linearGradient id="de-gold" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0"   stop-color="#f1e2c4"/>
-      <stop offset="0.5" stop-color="#b98a55"/>
-      <stop offset="1"   stop-color="#6e4a2a"/>
+      <stop offset="0"   stop-color="#c9fff0"/>
+      <stop offset="0.5" stop-color="#5cffd9"/>
+      <stop offset="1"   stop-color="#7c5cf0"/>
     </linearGradient>
 
     <!-- Shimmer that sweeps the monogram -->
     <linearGradient id="de-shimmer" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0"   stop-color="#b98a55" stop-opacity="0"/>
-      <stop offset="0.42" stop-color="#b98a55" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#f1e2c4"/>
-      <stop offset="0.58" stop-color="#b98a55" stop-opacity="0"/>
-      <stop offset="1"   stop-color="#b98a55" stop-opacity="0"/>
+      <stop offset="0"   stop-color="#5cffd9" stop-opacity="0"/>
+      <stop offset="0.42" stop-color="#5cffd9" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#c9fff0"/>
+      <stop offset="0.58" stop-color="#5cffd9" stop-opacity="0"/>
+      <stop offset="1"   stop-color="#5cffd9" stop-opacity="0"/>
       <animate attributeName="x1" values="-1;1;-1" dur="6s" repeatCount="indefinite"/>
       <animate attributeName="x2" values="0;2;0" dur="6s" repeatCount="indefinite"/>
     </linearGradient>
@@ -39,16 +39,16 @@
   </defs>
 
   <!-- Onyx field -->
-  <rect width="1200" height="420" fill="#0b0907"/>
+  <rect width="1200" height="420" fill="#070a16"/>
   <rect width="1200" height="420" fill="url(#de-vignette)"/>
   <rect width="1200" height="420" filter="url(#de-grain)" opacity="0.6"/>
 
   <!-- Gold frame (double hairline) -->
-  <rect x="60" y="60" width="1080" height="300" fill="none" stroke="#b98a55" stroke-width="0.6"/>
-  <rect x="64" y="64" width="1072" height="292" fill="none" stroke="#b98a55" stroke-width="0.4" opacity="0.45"/>
+  <rect x="60" y="60" width="1080" height="300" fill="none" stroke="#5cffd9" stroke-width="0.6"/>
+  <rect x="64" y="64" width="1072" height="292" fill="none" stroke="#5cffd9" stroke-width="0.4" opacity="0.45"/>
 
   <!-- Frame corners -->
-  <g stroke="#b98a55" stroke-width="0.5" fill="none">
+  <g stroke="#5cffd9" stroke-width="0.5" fill="none">
     <path d="M 60 76 L 60 60 L 76 60"/>
     <path d="M 1124 60 L 1140 60 L 1140 76"/>
     <path d="M 1140 344 L 1140 360 L 1124 360"/>
@@ -65,19 +65,19 @@
   <text x="600" y="220" text-anchor="middle" font-family="'Playfair Display', 'Bodoni Moda', Georgia, serif" font-size="180" font-weight="500" font-style="italic" fill="url(#de-shimmer)" data-slot="monogram" data-max="3" data-case="upper">YR</text>
 
   <!-- Hairline divider -->
-  <line x1="540" y1="240" x2="660" y2="240" stroke="#b98a55" stroke-width="0.6"/>
+  <line x1="540" y1="240" x2="660" y2="240" stroke="#5cffd9" stroke-width="0.6"/>
 
   <!-- Name -->
-  <text x="600" y="278" text-anchor="middle" font-family="'Playfair Display', Georgia, serif" font-size="28" font-weight="400" fill="#efe6d4" letter-spacing="3" data-slot="name" data-max="57">Yuvraj</text>
+  <text x="600" y="278" text-anchor="middle" font-family="'Playfair Display', Georgia, serif" font-size="28" font-weight="400" fill="#f1f5ff" letter-spacing="3" data-slot="name" data-max="57">Yuvraj</text>
 
   <!-- Tagline -->
-  <text x="600" y="304" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" fill="#b98a55" letter-spacing="6">— <tspan data-slot="tagline" data-max="80" data-case="upper">FULL-STACK ENGINEER · WEB · MOBILE · AI</tspan> —</text>
+  <text x="600" y="304" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" fill="#5cffd9" letter-spacing="6">— <tspan data-slot="tagline" data-max="80" data-case="upper">FULL-STACK ENGINEER · WEB · MOBILE · AI</tspan> —</text>
 
   <!-- Quote -->
-  <text x="600" y="338" text-anchor="middle" font-family="'Playfair Display', Georgia, serif" font-style="italic" font-size="14" fill="#a39682">"<tspan data-slot="epigraph" data-max="126">build it end to end, then make it feel good.</tspan>"</text>
+  <text x="600" y="338" text-anchor="middle" font-family="'Playfair Display', Georgia, serif" font-style="italic" font-size="14" fill="#94a3b8">"<tspan data-slot="epigraph" data-max="126">build it end to end, then make it feel good.</tspan>"</text>
 
   <!-- Top register -->
-  <g font-family="'JetBrains Mono', monospace" font-size="9" letter-spacing="4" fill="#b98a55">
+  <g font-family="'JetBrains Mono', monospace" font-size="9" letter-spacing="4" fill="#5cffd9">
     <g transform="translate(76,40)">
       <text x="0" y="0">EST. <tspan data-slot="est_year" data-max="12" data-case="upper">2026</tspan></text>
     </g>
@@ -87,5 +87,5 @@
   </g>
 
   <!-- Bottom register — JANE.DEV -->
-  <text x="600" y="392" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" fill="#a39682" letter-spacing="6">GITHUB.COM/RYUGAL17</text>
+  <text x="600" y="392" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" fill="#94a3b8" letter-spacing="6">GITHUB.COM/RYUGAL17</text>
 </svg>
