@@ -1,9 +1,9 @@
 // Generates the README artwork in assets/ from the MIT-licensed templates in scripts/templates
 // (awesome-github-profile by its contributors, see scripts/templates/LICENSE), recolored to midnight, mint and violet.
-//   assets/banner.svg    <- dark-elegant
-//   assets/sphere.svg    <- tech-sphere
-//   assets/dashboard.svg <- analytics-grid, filled with live GitHub data
-//   assets/stack.svg     <- built here from simple-icons
+//   assets/midnight/banner.svg    <- dark-elegant
+//   assets/midnight/sphere.svg    <- tech-sphere
+//   assets/midnight/dashboard.svg <- analytics-grid, filled with live GitHub data
+//   assets/midnight/stack.svg     <- built here from simple-icons
 // Usage: cd scripts && npm i && cd .. && GH_TOKEN=$(gh auth token) node scripts/generate.mjs
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
 import { dirname, join } from "node:path";
@@ -14,8 +14,8 @@ const OWNER = "ryugaL17";
 const token = process.env.GH_TOKEN || process.env.GITHUB_TOKEN;
 if (!token) throw new Error("GH_TOKEN is required");
 const tpl = (n) => readFileSync(join(root, "scripts/templates", n), "utf8");
-mkdirSync(join(root, "assets"), { recursive: true });
-const out = (n, s) => writeFileSync(join(root, "assets", n), s);
+mkdirSync(join(root, "assets/midnight"), { recursive: true });
+const out = (n, s) => writeFileSync(join(root, "assets/midnight", n), s);
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const fmtN = (n) => n.toLocaleString("en-US");
 
