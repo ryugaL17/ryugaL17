@@ -1,5 +1,5 @@
 // Generates the README artwork in assets/ from the MIT-licensed templates in scripts/templates
-// (awesome-github-profile by its contributors, see scripts/templates/LICENSE), recolored to midnight, mint and violet.
+// (awesome-github-profile by its contributors, see scripts/templates/LICENSE), used as-is (midnight, mint and violet).
 //   assets/midnight/banner.svg    <- dark-elegant
 //   assets/midnight/sphere.svg    <- tech-sphere
 //   assets/midnight/dashboard.svg <- analytics-grid, filled with live GitHub data
@@ -19,7 +19,6 @@ const out = (n, s) => writeFileSync(join(root, "assets/midnight", n), s);
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const fmtN = (n) => n.toLocaleString("en-US");
 
-const recolor = (svg, map) => svg.replace(/#[0-9a-fA-F]{6}\b/g, (m) => map[m.toLowerCase()] ?? m);
 function setSlot(svg, slot, value) {
   const re = new RegExp(`(<(text|tspan)\\b[^>]*data-slot="${slot}"[^>]*>)[^<]*(</\\2>)`, "g");
   let n = 0;
@@ -41,28 +40,25 @@ function mustReplace(svg, re, to) {
   return svg.replace(re, to);
 }
 
-// Theme: midnight, mint and violet. The sphere and dashboard templates already use it, so only the banner is recolored.
-const BANNER = { "#fde68a": "#c9fff0", "#d4af37": "#5cffd9", "#a07c1f": "#7c5cf0", "#0c0c0e": "#070a16", "#f5f5f0": "#f1f5ff", "#a3a3a3": "#94a3b8" };
-const SPHERE = {};
-const GRID = {};
+// Theme: midnight, mint and violet. All templates already use it, so nothing is recolored.
 
-// ---------- banner (Dark Elegant) ----------
+// ---------- banner (Neon Pulse) ----------
 {
-  let s = recolor(tpl("dark-elegant.svg"), BANNER);
-  s = setSlot(s, "monogram", "YR");
-  s = setSlot(s, "name", "Yuvraj");
-  s = setSlot(s, "tagline", "FULL-STACK ENGINEER · WEB · MOBILE · AI");
-  s = setSlot(s, "epigraph", "build it end to end, then make it feel good.");
-  s = setSlot(s, "est_year", "2026");
-  s = sub(s, "ATELIER · ", "GITHUB · @");
-  s = setSlot(s, "locations", OWNER);
-  s = setLine(s, "website", `GITHUB.COM/${OWNER.toUpperCase()}`);
-  out("banner.svg", s);
+  let s = tpl("neon-pulse-banner.svg");
+  s = setSlot(s, "name", "YUVRAJ");
+  s = setSlot(s, "tagline", "FULL-STACK · MOBILE · AI");
+  s = setSlot(s, "tags_one", "react");
+  s = setSlot(s, "tags_two", "next.js");
+  s = setSlot(s, "tags_three", "flutter");
+  s = setSlot(s, "tags_four", "python");
+  s = sub(s, "ONE FILE · NO SERVICES · NOTHING TO RATE-LIMIT", `GITHUB.COM/${OWNER.toUpperCase()}`);
+  s = sub(s, "N° MMXXVI / PULSE.04", "EST. 2026");
+  out("banner-pulse.svg", s);
 }
 
 // ---------- tech sphere ----------
 {
-  let s = recolor(tpl("tech-sphere.svg"), SPHERE);
+  let s = tpl("tech-sphere.svg");
   const v = {
     name: "Yuvraj", role: "FULL-STACK · MOBILE · AI",
     bio_line_one: "Web, mobile and AI in one orbit. The wider the", bio_line_two: "ring, the longer I have leaned on it:",
@@ -122,7 +118,7 @@ const points = (vals, x0, dx, yBase, yTop) => {
 
 // ---------- dashboard (Analytics Grid) ----------
 {
-  let s = recolor(tpl("analytics-grid.svg"), GRID);
+  let s = tpl("analytics-grid.svg");
   const c30 = sum(last(30)), p30 = sum(last(30, 30));
   s = sub(s, "LIVE · UPDATED 14s AGO", `UPDATED ${today}`);
   s = sub(s, "DASHBOARD · 2026 Q2", `DASHBOARD · ${today.slice(0, 4)} Q${Math.floor(new Date().getUTCMonth() / 3) + 1}`);
