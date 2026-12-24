@@ -29,16 +29,6 @@
 
 <img src="assets/divider.svg" width="100%" alt="">
 
-## `> projects`
-
-| Project | What it is | Stack |
-| :-- | :-- | :-- |
-| **firmable-enrichment-pipeline** | Firmable from your terminal and browser: a CLI, a terminal UI, and a Next.js console with an AI company-discovery chat. | ![TS](https://img.shields.io/badge/TypeScript-b87a45?style=flat-square&labelColor=0b0907) |
-| **firmable-console** | Web console for the Firmable API: AI company discovery chat, lookups, people search, tech stack, decisions and bulk enrichment. | ![TS](https://img.shields.io/badge/TypeScript-b87a45?style=flat-square&labelColor=0b0907) |
-| [**awesome-developer-conferences**](https://github.com/ryugaL17/awesome-developer-conferences) | Fork of a daily updated directory of developer, DevRel, cloud native and platform engineering conferences. | ![Python](https://img.shields.io/badge/Python-e6d5b8?style=flat-square&labelColor=0b0907) |
-
-<img src="assets/divider.svg" width="100%" alt="">
-
 ## `> stats`
 
 <div align="center">
